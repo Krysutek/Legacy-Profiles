@@ -1,0 +1,57 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "delivel.legacy-profiles",
+	"name": "Legacy Profiles",
+	"version": "v1.0.0",
+	"developer": "Delivel",
+	"description": "Brings old ProfilePage look",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"incompatibilities": {
+		"bitz.customprofiles": ">=1.1.6-beta.2",
+		"arcticwoof.profile_overhaul": ">=1.0.5"
+	},
+	"settings": {
+		"disable-followers": {
+			"type": "bool",
+			"name": "Disable Followers",
+			"description": "Remove followers from stats menu",
+			"default": true
+		},
+		"remove-notifications": {
+			"type": "bool",
+			"name": "Remove Notifications button",
+			"description": "Removes notification button from the bottom menu",
+			"default": true
+		},
+		"separate-socials": {
+			"type": "bool",
+			"name": "Separate Socials",
+			"description": "Separate socials into different buttons",
+			"default": true
+		},
+		"replace-buttons-menu": {
+			"type": "bool",
+			"name": "Replace Buttons Menu",
+			"description": "Replace the menu for buttons to the left side",
+			"default": true
+		},
+		"squash-stats-menu": {
+			"type": "bool",
+			"name": "Squash Stats Menu",
+			"description": "Makes the Stats menu smaller even without 2+ socials",
+			"default": false
+		}
+	},
+	"links": {
+		"community": "https://discord.gg/Tunmwu86W3",
+		"source": "https://github.com/delivel-tech/Legacy-Profiles"
+	}
+}

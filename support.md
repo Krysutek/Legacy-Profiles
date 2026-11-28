@@ -1,0 +1,1 @@
+<cy>Legacy Profiles</c> is completely free to use, however, if you <cp>like it</c> and want to <cg>support the developer</c>, consider a <cy>donation</c> on my [<cg>Boosty</c>](https://boosty.to/deliveltech/about)!
