@@ -1,12 +1,28 @@
-# ![🪪](frame:GJ_profileButton_001.png?scale=0.45) Legacy Profiles
-**Bring back the old profile look!**
+# ![🪪](frame:GJ_profileButton_001.png?scale=0.45) Profile Settings
+###### A mod for customizing the profile page's look to your liking!
+
+## About
+This mod fixes some profile page inconsistencies introduced by RobTop in update 2.209 and adds a lot of customization and legacy options.
 
 ---
 
-## About
-RobTop has changed the way profiles look in 2.209 update, and many players liked how it looked before. This mod makes the profiles the same way they were before: makes icons menu less wide, removes notifications button, moves comments button to the left side, and makes socials be separate buttons!
+> ![ℹ️](frame:GJ_infoIcon_001.png?scale=0.5) <cg>*Most of what the mod changes is highly customizable in **Mod Settings**, so you can always turn off what you don't like!*</c>
 
-> ![ℹ️](frame:GJ_infoIcon_001.png?scale=0.5) <cg>*Most of what mod changes is highly customizable in **Mod Settings**, you can always turn off what you don't like!*</c>
+## Visual Changes
+- Makes the icon kit border on the profile page aligned with the profile posts border
+- Replaces the out-of-place circled report button on profile pages with a square version for better consistency with other buttons
+
+---
+
+## Settings
+- Moves the follower count from the main stats display to the in-depth stats display
+- Remove the notifications button from the profile page
+- Separate socials into their own individual buttons
+- Move the user's comments button to the opposite side on the profile page
+- Move the stats closer together so they only display above the icon kit
+- Abbreviated stats (how they looked before update 2.201)
+- Displays diamonds in the main profile stats
+- Hide the jetpack from the icon kit on the profile page
 
 ---
 
