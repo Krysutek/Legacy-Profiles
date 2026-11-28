@@ -1,6 +1,5 @@
 #include <algorithm>
 #include "GUI/CCControlExtension/CCScale9Sprite.h"
-#include "Geode/platform/windows.hpp"
 #include "Geode/ui/BasedButtonSprite.hpp"
 #include "Geode/ui/Button.hpp"
 #include "Geode/ui/Layout.hpp"
