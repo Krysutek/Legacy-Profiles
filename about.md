@@ -1,4 +1,4 @@
-# ![🪪](frame:GJ_profileButton_001.png?scale=0.45) Profile Settings
+# ![🪪](frame:GJ_profileButton_001.png?scale=0.45) Profile Tweaks
 ###### A mod for customizing the profile page's look to your liking!
 
 ## About
@@ -15,7 +15,7 @@ This mod fixes some profile page inconsistencies introduced by RobTop in update 
 ---
 
 ## Settings
-- Moves the follower count from the main stats display to the in-depth stats display
+- Move the follower count from the main stats display to the in-depth stats display
 - Remove the notifications button from the profile page
 - Separate socials into their own individual buttons
 - Move the user's comments button to the opposite side on the profile page
