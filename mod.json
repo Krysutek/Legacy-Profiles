@@ -9,7 +9,7 @@
 	"name": "Legacy Profiles",
 	"version": "v1.0.0",
 	"developer": "Delivel",
-	"description": "Brings old ProfilePage look",
+	"description": "Tweak the profile page's look to your liking!",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
